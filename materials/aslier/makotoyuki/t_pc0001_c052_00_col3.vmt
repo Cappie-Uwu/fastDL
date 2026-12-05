@@ -1,0 +1,13 @@
+patch
+{
+	include	"materials/aslier/makotoyuki/vmt_base.vmt"
+	insert
+	{
+		
+	}
+	replace
+	{
+	"$basetexture" "aslier/makotoyuki/T_PC0001_C052_00_Col3"
+	$EmissiveBlendBaseTexture "aslier/makotoyuki/T_CH_SEES_03_Col2"
+}
+}
