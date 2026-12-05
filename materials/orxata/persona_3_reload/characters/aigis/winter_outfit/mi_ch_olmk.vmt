@@ -1,0 +1,5 @@
+Vertexlitgeneric
+{
+	$Basetexture 					Orxata\Persona_3_Reload\Characters\Common\Outline
+	$Nodecal						1
+}

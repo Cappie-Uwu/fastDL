@@ -1,0 +1,23 @@
+Eyerefract
+{
+	$Ambientocclcolor "[0 0 0]"
+	$Ambientoccltexture "Orxata/Persona_3_Reload/Characters/Common/Eyeball_AO"
+	$Ambientocclusion 1
+	
+	$Corneabumpstrength 0
+	$Corneatexture "Orxata/Persona_3_Reload/Characters/Common/Eye_Cornea"
+	
+	$Dilation 0.5
+	$Envmap "Env_Cubemap"
+	$Glossiness 0
+	
+	$Iris "Orxata/Persona_3_Reload/Characters/Aigis/Winter_Outfit/Aigis_Eyeball"
+	$Irisframe 0
+	
+	$Lightwarptexture "Orxata/Persona_3_Reload/Characters/Common/Lightwarp_eye"
+	
+	$Nodecal 1
+	
+	$Parallaxstrength 0
+	$Raytracesphere 0
+}

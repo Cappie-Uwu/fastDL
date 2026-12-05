@@ -1,0 +1,39 @@
+Vertexlitgeneric
+{
+	$Basemapalphaphongmask			1
+	$Basetexture 					Orxata\Persona_3_Reload\Characters\Aigis\Winter_Outfit\T_PC0007_H000_00_Col
+	$Color2							"[ 1.25 1.25 1.25  ]"
+	
+	$Halflambert					1
+	$Lightwarptexture 				Orxata\Persona_3_Reload\Characters\Common\Lightwarp
+	
+	$Model							1
+	$Nodecal 						1
+	
+	$Phong							1
+	$Phongalbedotint				1
+	$Phongboost						2.5
+
+	$Phongexponenttexture			Orxata\Persona_3_Reload\Characters\Common\Exponent
+	$Phongfresnelranges				"[ 1 1 1 ]"
+	
+	$Detail 						Models\Survivors\Survivor_It
+	$Detailscale 					3
+	$Detailblendfactor 				.001
+	$Detailblendmode 				0
+
+	$ITAmount 						0
+
+	Proxies
+	{
+			IT
+		{
+			ResultVar $ITAmount
+		}
+			Equals
+		{
+			SrcVar1 $ITAmount
+			ResultVar $Detailblendfactor
+		}
+	}
+}
