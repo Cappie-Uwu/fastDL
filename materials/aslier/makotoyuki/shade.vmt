@@ -1,0 +1,13 @@
+patch
+{
+	include	"materials/aslier/makotoyuki/vmt_base.vmt"
+	insert
+	{
+		
+	}
+	replace
+	{
+	"$basetexture" "aslier/makotoyuki/Shade"
+	"$translucent" 1
+}
+}
