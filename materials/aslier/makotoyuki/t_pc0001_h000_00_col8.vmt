@@ -1,0 +1,17 @@
+patch
+{
+	include	"materials/aslier/makotoyuki/vmt_base.vmt"
+	insert
+	{
+		
+	}
+	replace
+	{
+	"$basetexture" "aslier/makotoyuki/T_PC0001_H000_00_Col8"
+	$envmap "env_cubemap"
+}
+}
+// "VertexLitGeneric"
+// {
+// 	"$basetexture" "aslier/makotoyuki/T_PC0001_H000_00_Col8"
+// }
