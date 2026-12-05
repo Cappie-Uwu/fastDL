@@ -1,0 +1,26 @@
+VertexlitGeneric
+{
+	$basetexture "models\persona\joker\hair"
+	$bumpmap "models\persona\joker\flat"
+	$ambientocclusion	"0"
+	$color2 "0.9"
+	$lightwarptexture "models\persona\joker\smash_u_hair_lightwarp"
+	$halflambert "1"
+	$detail "models\survivors\survivor_it.vtf"
+	$detailscale 3
+	$detailblendfactor ".001" 
+	$detailblendmode 0
+	$ITAmount 0
+Proxies
+{
+	IT
+	{
+	resultVar $ITAmount
+	}
+Equals
+	{
+	srcVar1 $ITAmount
+	resultVar $detailblendfactor
+	}
+}
+}

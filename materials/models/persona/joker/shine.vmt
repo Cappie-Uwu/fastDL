@@ -1,0 +1,7 @@
+VertexlitGeneric
+{
+	$basetexture "models\persona\joker\white"
+	$bumpmap "models\persona\joker\flat"
+	$lightwarptexture "models\persona\joker\white"
+	$phong "1"
+}

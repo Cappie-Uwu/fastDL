@@ -1,0 +1,19 @@
+EyeRefract
+{
+	$Iris "models\persona\joker\eye" 
+	$AmbientOcclTexture "models\persona\joker\eye_ao"
+	$lightwarptexture "models\persona\joker\eye_lightwarp"
+	$Envmap "models\persona\joker\white"
+	$CorneaTexture "Engine/eye-cornea" 
+	$EyeballRadius ".2" 
+	$Glossiness "0"
+	$AmbientOcclColor "[1.08 1 1]" 
+	$Dilation ".75" 
+	$ParallaxStrength ".1" 
+	$CorneaBumpStrength ".5" 
+	$halflambert "1"
+	$nodecal "1"
+	$ambientocclusion "1"
+	$RaytraceSphere "0"
+	$SphereTexkillCombo "0"
+}
