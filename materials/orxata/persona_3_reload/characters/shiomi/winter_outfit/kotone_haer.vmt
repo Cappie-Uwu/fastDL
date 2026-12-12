@@ -1,0 +1,38 @@
+VertexLitGeneric
+{
+	$Basemapalphaphongmask			1
+	$Basetexture 					Orxata\Persona_3_Reload\Characters\Shiomi\winter_outfit\kotone_hair_col_packed
+	$Color2							"[ 1.25 1.25 1.25 ]"
+
+	$Halflambert					1
+	$Lightwarptexture 				Orxata\Persona_3_Reload\Characters\Common\Lightwarp
+
+	$Model							1
+	$Nodecal 						1
+
+	$Phong							1
+	$Phongalbedotint				1
+	$Phongboost						20
+	$Phongexponenttexture			Orxata\Persona_3_Reload\Characters\Common\exponent
+	$Phongfresnelranges				"[1 1 1]"
+
+	$Detail 						Models\Survivors\Survivor_It
+	$Detailscale 					3
+	$Detailblendfactor 				.001
+	$Detailblendmode 				0
+
+	$ITAmount 						0
+
+	Proxies
+	{
+			IT
+		{
+			ResultVar $ITAmount
+		}
+			Equals
+		{
+			SrcVar1 $ITAmount
+			ResultVar $Detailblendfactor
+		}
+	}
+}

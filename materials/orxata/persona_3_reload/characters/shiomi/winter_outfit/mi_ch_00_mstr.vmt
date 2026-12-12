@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	$Basetexture 					Orxata\Persona_3_Reload\Characters\Common\Shadow
+	
+	$translucent					1
+	
+	$Model							1
+	$Nodecal 						1
+}
